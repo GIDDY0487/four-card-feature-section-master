@@ -1,0 +1,331 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: grid;
+    grid-template-areas: 'mainContainer' 
+                        'subContainer'
+                        'footer';
+    grid-template-rows: 1fr 1fr 1fr;
+    column-gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    padding: 4rem;
+}
+
+.mainContainer{
+    grid-area: 'mainContainer';
+    height: 100%;
+}
+
+.mainContainer,h1,span,p{
+    font-family: poppins;
+    text-align: center;
+}
+
+.mainContainer h1{
+    font-weight: 200;
+    color: hsl(212, 6%, 44%);
+}
+
+.mainContainer span{
+    font-weight: 600;
+    color: hsl(234, 12%, 34%);
+}
+
+.mainContainer p{
+    font-weight: 400;
+    color: hsl(212, 6%, 44%);
+    font-size: .9rem;
+    text-align: center;
+}
+
+.subContainer{
+    grid-area: 'subContainer';
+    height: 80%;
+    display: grid;
+    grid-template-areas: 'supervisor''team-builder-and-karma''calculator';
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 2rem;
+    place-items: center;
+}
+
+.supervisor{
+    grid-area: 'supervisor';
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(180, 62%, 55%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.supervisor,text>h2{
+    font-family: poppins;
+}
+
+.supervisor .icons>img{
+    display: flex;
+    align-self: flex-end;
+    padding: 1rem 1rem;
+}
+
+.team-builder-and-karma{
+    display: grid;
+    grid-area: 'team-builder-and-karma';
+    grid-area: 'team-builder' 
+                'karma';
+    grid-template-rows: 1fr 1fr;
+    row-gap: 2rem;
+}
+
+.team-builder{
+    grid-area: 'team-builder';
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(0, 78%, 62%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.team-builder,text>h2{
+    font-family: poppins;
+}
+
+.karma{
+    grid-area: 'karma';
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(34, 97%, 64%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.karma,text>h2{
+    font-family: poppins;
+}
+
+.text{
+    grid-area: 'text';
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    color: hsl(212, 6%, 44%);
+}
+
+.text+h2,p{
+    color: hsl(212, 6%, 44%);
+    text-align: start;
+}
+
+.icons{
+    grid-area: 'icons';
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+    padding: 1rem 1rem;
+}
+
+.calculator{
+    grid-area: 'calculator';
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(212, 86%, 64%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.calculator,text>h2{
+    font-family: poppins;
+}
+
+.calculator .icons>img{
+    display: flex;
+    align-self: flex-end;
+    padding: 1rem 1rem;
+}
+
+.calculator,text>h2{
+    font-family: poppins;
+} 
+
+.footer{
+    grid-area: 'footer';
+    height: 10%;
+}
+
+.footer>p{
+    font-size: .8rem;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+}
+
+.footer p>a{
+    font-size: 1rem;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+}
+
+@media screen and (max-width: 786px){
+    *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    height: 300%;
+    padding: 4rem;
+}
+
+.mainContainer{
+    height: 20%;
+}
+
+.mainContainer,h1,span,p{
+    font-family: poppins;
+    text-align: center;
+}
+
+.mainContainer h1{
+    font-weight: 200;
+    color: hsl(212, 6%, 44%);
+}
+
+.mainContainer span{
+    font-weight: 600;
+    color: hsl(234, 12%, 34%);
+}
+
+.mainContainer p{
+    font-weight: 400;
+    color: hsl(212, 6%, 44%);
+    font-size: .9rem;
+    text-align: center;
+}
+
+.subContainer{
+    height: 200%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    place-items: center;
+}
+
+.supervisor{
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(180, 62%, 55%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.supervisor,text>h2{
+    font-family: poppins;
+}
+
+.supervisor .icons>img{
+    display: flex;
+    align-self: flex-end;
+    padding: 1rem 1rem;
+}
+
+.team-builder-and-karma{
+    display: flex;
+    flex-direction: column;
+    column-gap: 2rem;
+}
+
+.team-builder{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(0, 78%, 62%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.team-builder,text>h2{
+    font-family: poppins;
+}
+
+.karma{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(34, 97%, 64%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.karma,text>h2{
+    font-family: poppins;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    color: hsl(212, 6%, 44%);
+}
+
+.text+h2,p{
+    color: hsl(212, 6%, 44%);
+    text-align: start;
+}
+
+.icons{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+    padding: 1rem 1rem;
+}
+
+.calculator{
+    background-color: white;
+    box-shadow: 0rem -.3rem hsl(212, 86%, 64%),
+                0rem .2rem .9rem  hsl(234, 12%, 34%);
+                padding: 1rem;
+    border-radius: .3rem;
+}
+
+.calculator,text>h2{
+    font-family: poppins;
+}
+
+.calculator .icons>img{
+    display: flex;
+    align-self: flex-end;
+    padding: 1rem 1rem;
+}
+
+.calculator,text>h2{
+    font-family: poppins;
+} 
+
+.footer>p{
+    font-size: 11px;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+}
+
+.footer p>a{
+    font-size: 11px;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+}
+}
